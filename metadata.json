@@ -1,0 +1,6 @@
+{
+  "name": "Domino's Pizza Ordering & Tracker",
+  "description": "Order hot, fresh artisan pizzas with live customization, instant deals, cart checkout, and real-time kitchen-to-doorstep tracking.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
